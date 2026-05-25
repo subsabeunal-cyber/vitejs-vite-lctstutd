@@ -132,7 +132,7 @@ const TR = {
 };
 const t = (cfg, key) => (TR[cfg?.lang || "en"] || TR.en)[key] || TR.en[key] || key;
 
-// ── French translations ──────────────────────────────────────────────────────
+// ── French translations final ──────────────────────────────────────────────────────
 TR.fr = {
     setup_title: "Bienvenue ! Configurons votre application.",
     setup_name: "Votre nom ou surnom",
